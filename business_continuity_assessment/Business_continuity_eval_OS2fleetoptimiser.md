@@ -56,7 +56,7 @@ The row referenced in the Risk column is the row in the spread sheet.
 | CT-R08 — Data processing agreements are not in place before data is moved (row 9)                                                                     | 3          | 5      | 🔴 **Critical** (15) |
 | CT-R09 — Data migration fails or data is lost. Loss of data integrity. Data can not be trusted. (row 10)                                              | 3          | 5      | 🔴 **Critical** (15) |
 | CT-R10 — Lack of automated tests leads to errors when changes are made (row 11)                                                                       | 4          | 4      | 🔴 **Critical** (16) |
-| CT-R11 — Backup and restore procedures are not implemented at new supplier or Backups from old supplier can't be restored in new invironment (row 12) | 3          | 5      | 🔴 **Critical** (15) |
+| CT-R11 — Backup and restore procedures are not implemented at new supplier or Backups from old supplier can't be restored in new environment (row 12) | 3          | 5      | 🔴 **Critical** (15) |
 | CT-R12 — Outdated dependencies and technical debt (row 13)                                                                                            | 4          | 3      | 🟠 **High** (12)     |
 | CT-R13 — No CI/CD pipelines or CI/CD and release process failures. Manual deployments. (row 14)                                                       | 4          | 3      | 🟠 **High** (12)     |
 | CT-R14 — The Keycloak setup and role model documentation is inadequate (row 15)                                                                       | 3          | 4      | 🟠 **High** (12)     |
@@ -77,7 +77,7 @@ The row referenced in the Risk column is the row in the spread sheet.
 | CT-R29 — New hosting does not meet data location and sovereignty requirements (row 30)                                                                | 2          | 4      | 🟠 **High** (8)      |
 | CT-R30 — Unclear rights to code and components (row 31)                                                                                               | 2          | 4      | 🟠 **High** (8)      |
 | CT-R31 — Further development stalls during the handover (row 32)                                                                                      | 4          | 2      | 🟠 **High** (8)      |
-| CT-R32 — The new environment has insufficient capacity. Undocumtede node sizes for workloads at old supplier. (row 33)                                | 2          | 3      | 🟢 **Low** (6)       |
+| CT-R32 — The new environment has insufficient capacity. Undocumented node sizes for workloads at old supplier. (row 33)                               | 2          | 3      | 🟢 **Low** (6)       |
 | CT-R33 — Recovery Point Objective (RPO) and Recovery Time Objective (RTO) are not agreed and tested (row 34)                                          | 2          | 3      | 🟢 **Low** (6)       |
 | CT-R34 — Inability to reprocess and reconcile data (row 35)                                                                                           | 3          | 3      | 🟠 **High** (9)      |
 | CT-R35 — Insufficient regression, integration and security testing (row 36)                                                                           | 3          | 3      | 🟠 **High** (9)      |
@@ -87,7 +87,7 @@ The row referenced in the Risk column is the row in the spread sheet.
 | CT-R39 — No approved reference calculations or test datasets (row 40)                                                                                 | 3          | 4      | 🟠 **High** (12)     |
 | CT-R40 — No Business Continuity Policy (row 41)                                                                                                       | 4          | 4      | 🔴 **Critical** (16) |
 | SF-F01 — No other supplier can take over quickly (row 2)                                                                                              | 4          | 4      | 🔴 **Critical** (16) |
-| SF-F02 — The documentation is not good enough for a third party to take over the solution by it self (row 3)                                          | 4          | 4      | 🔴 **Critical** (16) |
+| SF-F02 — The documentation is not good enough for a third party to take over the solution by itself (row 3)                                           | 4          | 4      | 🔴 **Critical** (16) |
 | SF-F03 — The supplier loses the key staff who know the solution (row 4)                                                                               | 3          | 5      | 🔴 **Critical** (15) |
 | SF-F04 — A cyberattack or ransomware leaves the supplier unable to operate (row 5)                                                                    | 3          | 5      | 🔴 **Critical** (15) |
 | SF-F05 — OS2 has no access to source code, build pipeline or container images (row 6)                                                                 | 3          | 5      | 🔴 **Critical** (15) |
@@ -103,10 +103,10 @@ The row referenced in the Risk column is the row in the spread sheet.
 | SF-F17 — The hosting subcontractor or data centre fails (row 16)                                                                                      | 2          | 5      | 🟠 **High** (10)     |
 | SF-F18 — Production data is inaccessible or withheld (row 17)                                                                                         | 2          | 5      | 🟠 **High** (10)     |
 | SF-F19 — A legal dispute about termination delays the takeover (row 18)                                                                               | 3          | 3      | 🟠 **High** (9)      |
-| SF-F20 — Procurement rules prevent a fast contract with a new supplier (row 19)                                                                       | 3          | 3      | 🟠 **High** (9)      |
+| SF-F20 — Procurement-rules prevent a speedy contract with a new supplier (row 19)                                                                     | 3          | 3      | 🟠 **High** (9)      |
 | SF-R21 — No Business Continuity Policy (row 20)                                                                                                       | 4          | 4      | 🔴 **Critical** (16) |
 
-**Traceability:** CT IDs refer to the worksheet ( Risks_OS2fleetoptimiser.xlsx) Controlled transfer; SF IDs refer to Supplier failure
+**Traceability:** CT IDs refer to the worksheet (Risks_OS2fleetoptimiser.xlsx) Controlled transfer; SF IDs refer to Supplier Failure
 
 Risk assessment criteria established per ISO/IEEC 27001:2022, 6.1.2; scales and rating bands defined below. Each risk rating maps to one label in the issue tracker: `risk:critical`, `risk:high`, `risk:low`.
 
